@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.hoagieworkforce.openwebui</string>
+  <key>ProgramArguments</key><array>
+    <string>__UV__</string><string>tool</string><string>run</string><string>--python</string><string>3.11</string>
+    <string>open-webui</string><string>serve</string><string>--port</string><string>8080</string>
+  </array>
+  <key>EnvironmentVariables</key><dict>
+    <key>DATA_DIR</key><string>__BOX_HOME__/open-webui</string>
+    <key>OLLAMA_BASE_URL</key><string>http://127.0.0.1:11434</string>
+    <key>ENABLE_OPENAI_API</key><string>False</string>
+    <key>ENABLE_WEB_SEARCH</key><string>False</string>
+    <key>ENABLE_SIGNUP</key><string>True</string>
+    <key>DEFAULT_USER_ROLE</key><string>pending</string>
+    <key>ANONYMIZED_TELEMETRY</key><string>False</string>
+    <key>DO_NOT_TRACK</key><string>True</string>
+    <key>SCARF_NO_ANALYTICS</key><string>True</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>__BOX_HOME__/open-webui/server.log</string>
+  <key>StandardErrorPath</key><string>__BOX_HOME__/open-webui/server.log</string>
+</dict></plist>
